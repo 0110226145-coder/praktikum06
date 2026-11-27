@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praktikum 6 - Basic JavaScript</title>
+  </head>
+  <body>
+    <h2>Praktikum Mandiri Pengolah Nilai Mahasiswa</h2>
+    <p>Lihat hasil program melalui Console (F12).</p>
+
+    <script>
+      // Data mahasiswa
+      const nama = "Lila";
+
+      // Variabel nilai mahasiswa
+      const tugas = 80;
+      const uts = 70;
+      const uas = 90;
+
+      // Menghitung nilai akhir
+      const nilaiAkhir = tugas * 0.3 + uts * 0.3 + uas * 0.4;
+
+      // Menentukan status kelulusan
+      let statusKelulusan;
+
+      if (nilaiAkhir >= 60) {
+        statusKelulusan = "LULUS";
+      } else {
+        statusKelulusan = "TIDAK LULUS";
+      }
+
+      // Menampilkan hasil ke Console
+      console.log("Nama Mahasiswa:", nama);
+      console.log("Nilai Akhir:", nilaiAkhir);
+      console.log("Status Kelulusan:", statusKelulusan);
+    </script>
+  </body>
+</html>
